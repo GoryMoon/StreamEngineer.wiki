@@ -1,5 +1,10 @@
 The `Decimals` column tell if the item work with decimal amounts or only in whole numbers.
 
+The json format for an item is:
+```json
+{"id":"Ore/Stone","amount":"1"}
+```
+
 ## Ore
 
 | Id                                               | Display Name            | Decimals | Notes |
